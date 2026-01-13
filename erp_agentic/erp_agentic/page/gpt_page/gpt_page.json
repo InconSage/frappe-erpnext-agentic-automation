@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-01-11 21:00:29.931980",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-11 21:00:29.931980",
+ "modified_by": "Administrator",
+ "module": "Erp Agentic",
+ "name": "gpt-page",
+ "owner": "Administrator",
+ "page_name": "gpt-page",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "GPT"
+}

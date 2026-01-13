@@ -144,7 +144,11 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
-
+doc_events = {
+    "Sales Order": {
+        "on_submit": "erp_agentic.overrides.sales_order_langgraph.enqueue_on_submit"
+    }
+}
 # Scheduled Tasks
 # ---------------
 
